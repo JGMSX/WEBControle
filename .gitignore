@@ -1,0 +1,11 @@
+# nunca subir
+dist/
+node_modules/
+_privado/
+originais/
+.env
+*.rar
+*.zip
+*.psd
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+{
+  "name": "webcontrole",
+  "version": "1.0.0",
+  "description": "Modelo de landing page para pequenos negócios prestadores de serviços (barbearia, lava-rápido etc.), com base para evoluir para gestão.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:producao": "node scripts/build.mjs --strict",
+    "start": "node scripts/build.mjs && node scripts/servir.mjs",
+    "test": "node scripts/testar.mjs",
+    "exemplo:barbearia": "node scripts/build.mjs --config exemplos/barbearia.config.json --out dist-exemplo",
+    "exemplo:lava-rapido": "node scripts/build.mjs --config exemplos/lava-rapido.config.json --out dist-exemplo"
+  }
+}
